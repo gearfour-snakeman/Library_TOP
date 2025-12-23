@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1><svg height = "1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>library</title><path d="M12,8A3,3 0 0,0 15,5A3,3 0 0,0 12,2A3,3 0 0,0 9,5A3,3 0 0,0 12,8M12,11.54C9.64,9.35 6.5,8 3,8V19C6.5,19 9.64,20.35 12,22.54C14.36,20.35 17.5,19 21,19V8C17.5,8 14.36,9.35 12,11.54Z" /></svg>Library</h1>
+    <button id="formbutton">Add book</button>
+    <dialog>
+        <form action="" id="myform">
+            <h3>Add a book to your library</h3>
+            <input type="text" placeholder="Title of the book" id="title">
+            <input type="text" placeholder="Author of the book" id="author">
+            <input type="number" placeholder="Number of pages" id="pages">
+            <label for="read"style="display:flex; align-items:center;gap: 16px;">Read? : <input id="read" type="checkbox"></label>
+            <button type="submit" id="submitbutton">Add book</button>
+        </form>
+    </dialog>
+
+    <main id="main">
+        <div class="card">
+            <h3>The Hobbit</h3>
+            <p>Author: JRR Tolkien</p>
+            <p>Pages: 295</p>
+            <p class="read-status">Status: Read</p>
+            <button class="toggle-read">Toggle Read</button>
+            <button class="delete-book">Remove from List</button>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
